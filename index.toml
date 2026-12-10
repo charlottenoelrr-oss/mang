@@ -2,7 +2,7 @@ hash-format = "sha256"
 
 [[files]]
 file = "RequiredMods/Both/building/axiom.pw.toml"
-hash = "e1edee0c97fc007538ac70b42a9f7f2702172be472f9d8acd9660291bccd917f"
+hash = "6e613b5ce41149a643c491da757a2f5cf7e7aea53f61a0d2c8a80a3bae6a821f"
 metafile = true
 
 [[files]]
