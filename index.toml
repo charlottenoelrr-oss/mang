@@ -1,13 +1,33 @@
 hash-format = "sha256"
 
 [[files]]
-file = "RequiredMods/ServerOnlys/game/tasksystem-0.1.0.jar"
-hash = "fb40013c346c83ae1a0d84b1b85d5c8aa211230b25f37be95dce74b9d7c5159e"
+file = "RequiredMods/Both/library/fabric-api.pw.toml"
+hash = "dc58c1bbf0b6344f84dcd6f57cd67d61e0eaec018e5492ef93b858dfdbcd4324"
+metafile = true
 
 [[files]]
-file = "RequiredMods/ServerOnlys/library/fabric-api.pw.toml"
-hash = "721ce25626cd3c6c5e783ba550e0254a6b0e12ba599c6717b41ebe6a76155b9d"
+file = "RequiredMods/Clients/performance/entityculling.pw.toml"
+hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
 metafile = true
+
+[[files]]
+file = "RequiredMods/Clients/performance/immediatelyfast.pw.toml"
+hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+metafile = true
+
+[[files]]
+file = "RequiredMods/Clients/performance/reeses-sodium-options.pw.toml"
+hash = "1c160383081575a11e08d6cfc5594ab9c73ce5616044bc9de980d6cad28184f4"
+metafile = true
+
+[[files]]
+file = "RequiredMods/Clients/performance/sodium.pw.toml"
+hash = "9d08adfca3cc3b396cf3492b07f83e01b4eeb704081d5b46904a64e0da80165d"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/game/tasksystem-0.1.0.jar"
+hash = "fb40013c346c83ae1a0d84b1b85d5c8aa211230b25f37be95dce74b9d7c5159e"
 
 [[files]]
 file = "RequiredMods/ServerOnlys/library/serverpanel_link-1.1.0+fabric-26.3.jar"
