@@ -51,7 +51,3 @@ metafile = true
 [[files]]
 file = "VanillaManager.jar"
 hash = "cf1b401b9164654cec4ee62808d2b97af9aef0eb373947d58237daa5378ffd0b"
-
-[[files]]
-file = "instance/Mang-instance.zip"
-hash = "6d7d8e7257b51b862b1a3f0e0907c8165f1767cadbd0ad19e3987d9dd55896a0"
