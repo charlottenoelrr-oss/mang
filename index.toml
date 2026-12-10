@@ -1,0 +1,49 @@
+hash-format = "sha256"
+
+[[files]]
+file = "RequiredMods/ServerOnlys/library/fabric-api.pw.toml"
+hash = "721ce25626cd3c6c5e783ba550e0254a6b0e12ba599c6717b41ebe6a76155b9d"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/library/serverpanel_link-1.1.0+fabric-26.3.jar"
+hash = "44ee8395acde948bbeed2405c339cbcf9ff65997ee17cb5a46b35f04e92685c0"
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/c2me-fabric.pw.toml"
+hash = "83605dc56161a8686aa18a75add65f97c7f2f8bb7132eedde0bb53eca0fc67c8"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/ferrite-core.pw.toml"
+hash = "6e39103786c6f5cf810a3e6d4dce639cffbf432b0622d1691cd1862bc308358f"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/krypton.pw.toml"
+hash = "d2270d83f52a100881039af3773e996e130f443d16686b1813d24c7d05df26f2"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/lithium.pw.toml"
+hash = "da92c42765679eaa6ace02c4b5eae83a923e0436f2421b6b5c8a79d52fe83256"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/modernfix-mvus.pw.toml"
+hash = "7d283ce214576a2213b8510fa3a6abb29f3e069e6f68d7f96807fda83a92d4e2"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/scalablelux.pw.toml"
+hash = "35cdd5ee6d894a2448a023de7d58143d6eabc34474da8b7337c89481dec1756f"
+metafile = true
+
+[[files]]
+file = "RequiredMods/ServerOnlys/performance/spark.pw.toml"
+hash = "e8c78b7dc75f1588699a8c34b11ad635435281ff3e3b3e57940789335b952bfb"
+metafile = true
+
+[[files]]
+file = "VanillaManager.jar"
+hash = "cf1b401b9164654cec4ee62808d2b97af9aef0eb373947d58237daa5378ffd0b"

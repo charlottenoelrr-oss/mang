@@ -1,0 +1,13 @@
+name = "Mang"
+author = "Mr1"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "209ce5a4d1532b2dae4f61ff4c330863653eab05d8f68c47827e19ee5740225b"
+
+[versions]
+fabric = "0.20.1"
+minecraft = "26.3"
