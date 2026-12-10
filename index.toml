@@ -1,6 +1,10 @@
 hash-format = "sha256"
 
 [[files]]
+file = "RequiredMods/ServerOnlys/game/tasksystem-0.1.0.jar"
+hash = "fb40013c346c83ae1a0d84b1b85d5c8aa211230b25f37be95dce74b9d7c5159e"
+
+[[files]]
 file = "RequiredMods/ServerOnlys/library/fabric-api.pw.toml"
 hash = "721ce25626cd3c6c5e783ba550e0254a6b0e12ba599c6717b41ebe6a76155b9d"
 metafile = true
