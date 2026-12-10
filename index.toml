@@ -27,6 +27,11 @@ file = "RequiredMods/Clients/building/block-blocker-1.1.8-mc26.3-fabric.jar"
 hash = "07aeedf6877e4e75af54d1b4df0d955abbde4b52b74019e6839d2cc7043366a0"
 
 [[files]]
+file = "RequiredMods/Clients/library/cloth-config.pw.toml"
+hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
+metafile = true
+
+[[files]]
 file = "RequiredMods/Clients/performance/entityculling.pw.toml"
 hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
 metafile = true
@@ -34,6 +39,16 @@ metafile = true
 [[files]]
 file = "RequiredMods/Clients/performance/immediatelyfast.pw.toml"
 hash = "a7f6a1543f41198911a8b1e5e059fa0c8003365ebd6c2314e2dfa0806aff300a"
+metafile = true
+
+[[files]]
+file = "RequiredMods/Clients/performance/iris.pw.toml"
+hash = "6577d3d37ef8fe58587cb9e79216e2c2b6ffb0b8d78e09ee36d1271e7c97984c"
+metafile = true
+
+[[files]]
+file = "RequiredMods/Clients/performance/moreculling.pw.toml"
+hash = "b02c935ed3d808fb6bc3a89acb8ebe261ed175b86b2542d88d8b2c19240fc2f8"
 metafile = true
 
 [[files]]
