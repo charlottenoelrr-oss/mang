@@ -32,6 +32,10 @@ hash = "edacd02397d1f2d1ab9a69e7acd366df5a74b15d8166373d7ad9a2437cdd18be"
 metafile = true
 
 [[files]]
+file = "RequiredMods/Clients/library/netguard-1.0.0.jar"
+hash = "918b2a2d58782e2c9a6427dfe9fac4f1e775539916657367357d8f62d4ee7ec9"
+
+[[files]]
 file = "RequiredMods/Clients/performance/entityculling.pw.toml"
 hash = "776163886f16a283c807b51dc8be1a544c90a4c7eec92a4cc435db71f339a5eb"
 metafile = true

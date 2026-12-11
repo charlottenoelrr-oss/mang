@@ -1,12 +1,12 @@
 name = "Mang"
 author = "Mr1"
-version = "1.3.2"
+version = "1.3.3"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "070ed00bc2594662cc15ce1bf41c3972cc7e11df5cbedc4c8a9f618938961699"
+hash = "21c696598e5a97216858fab5b4ec39abcfd4023c65645df5d9276fe69175aee8"
 
 [versions]
 fabric = "0.20.1"
